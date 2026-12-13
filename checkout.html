@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Checkout | DIM Gadget PH</title><meta name="description" content="Demo checkout for DIM Gadget PH.">
+<meta property="og:title" content="Checkout | DIM Gadget PH"><meta property="og:description" content="Demo checkout for DIM Gadget PH.">
+<link rel="icon" href="assets/images/logo.png"><link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head>
+<body data-page="checkout"><header id="hdr"></header>
+
+<section><div class="wrap"><h1 style="font-size:2.4rem">Checkout</h1><p class="sub">Demo checkout – no real order or payment is processed. Do not enter card details.</p>
+<div class="two" style="margin-top:30px"><form id="co" class="f" novalidate><label>Full name</label><input required><span class="err"></span>
+<label>Email</label><input type="email" required><span class="err"></span><label>Phone</label><input type="tel" required><span class="err"></span>
+<label>Delivery address</label><input required><span class="err"></span><label>City</label><input required><span class="err"></span><label>Postal code</label><input required><span class="err"></span>
+<div class="pay"><label><input type="radio" name="p" checked> Cash on Delivery (if available)</label><label><input type="radio" name="p"> GCash (subject to merchant integration)</label><label><input type="radio" name="p"> Maya (subject to merchant integration)</label><label><input type="radio" name="p"> Visa / Mastercard (subject to merchant integration)</label></div>
+<button class="btn">Review (demo)</button><p id="res" class="sub"></p></form>
+<div class="box"><h3>Order Summary</h3><div id="os"></div><h2 style="margin-top:14px">Total: <span id="tot"></span></h2></div></div></div></section>
+<footer id="ftr"></footer>
+<script src="js/products.js"></script><script src="js/script.js"></script></body></html>
